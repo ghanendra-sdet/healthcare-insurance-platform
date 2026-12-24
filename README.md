@@ -8,8 +8,7 @@
 > Members/Patients.
 >
 > All content here uses **generic/sample data only**. No client names, company names, or
-> confidential/production information are included. Dates and timelines are placeholders —
-> update `[Timeline]` before publishing.
+> confidential/production information are included.
 >
 > 📍 **New here?** [`docs/README.md`](./docs/README.md) is a documentation map answering "what is
 > this, how does it work, who's involved, what does it depend on" — with a recommended reading
@@ -94,8 +93,6 @@ claim lifecycle, from requirements through release sign-off.
   and retesting resolved defects before closure
 - **QA sign-off reporting** — preparing end-of-sprint QA sign-off reports and sharing them with
   the team and stakeholders
-
-**Timeline:** `[Add Duration]`
 
 ---
 
